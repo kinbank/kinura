@@ -43,7 +43,7 @@
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
             "dc:description": "\nRaw lexical data item as it can be pulled out of the original datasets.\n\nThis is the basis for creating rows in CLDF representations of the data by\n- splitting the lexical item into forms\n- cleaning the forms\n- potentially tokenizing the form\n",
-            "dc:extent": 0,
+            "dc:extent": 2704,
             "tableSchema": {
                 "columns": [
                     {
@@ -146,7 +146,8 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
-            "dc:extent": 0,
+            "dc:description": "CustomLanguage(ID: str = '', Name: Optional[str] = None, ISO639P3code: Optional[str] = None, Glottocode: Optional[str] = None, Macroarea: Optional[str] = None, Latitude: Optional[float] = None, Longitude: Optional[float] = None, Glottolog_Name: Optional[str] = None, Family: Optional[str] = None, Label: Optional[str] = None, Project: Optional[str] = None, ProjectFile: Optional[str] = None, ProjectName: Optional[str] = None, EntryDate: Optional[str] = None, Comment: Optional[str] = None, Link: Optional[str] = None, Set: Optional[str] = None)",
+            "dc:extent": 19,
             "tableSchema": {
                 "columns": [
                     {
@@ -202,6 +203,38 @@
                     {
                         "datatype": "string",
                         "name": "Family"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Label"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Project"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "ProjectFile"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "ProjectName"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "EntryDate"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Comment"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Link"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Set"
                     }
                 ],
                 "primaryKey": [
@@ -212,7 +245,8 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
-            "dc:extent": 0,
+            "dc:description": "CustomConcept(ID: Optional[str] = '', Name: Optional[str] = '', Concepticon_ID: Optional[str] = None, Concepticon_Gloss: Optional[str] = None, Parameter: Optional[str] = None, Group: Optional[str] = None, Dataset: Optional[str] = None)",
+            "dc:extent": 957,
             "tableSchema": {
                 "columns": [
                     {
@@ -234,6 +268,18 @@
                     {
                         "datatype": "string",
                         "name": "Concepticon_Gloss"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Parameter"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Group"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Dataset"
                     }
                 ],
                 "primaryKey": [
