@@ -1,0 +1,11 @@
+[32mINFO   [0m running _cmd_makecldf on kinbank ...[0m
+[32mINFO   [0m file written: /Users/u1123114/Documents/projects/kinbank/kinura/kinbank/cldf/.transcription-report.json[0m
+[32mINFO   [0m Summary for dataset /Users/u1123114/Documents/projects/kinbank/kinura/kinbank/cldf/cldf-metadata.json
+- **Varieties:** 20 (linked to 20 different Glottocodes)
+- **Concepts:** 226 (linked to 19 different Concepticon concept sets)
+- **Lexemes:** 3,314
+- **Sources:** 0
+- **Synonymy:** 1.37[0m
+[32mINFO   [0m file written: /Users/u1123114/Documents/projects/kinbank/kinura/kinbank/TRANSCRIPTION.md[0m
+[32mINFO   [0m file written: /Users/u1123114/Documents/projects/kinbank/kinura/kinbank/cldf/lingpy-rcParams.json[0m
+[32mINFO   [0m ... done kinbank [332.6 secs][0m

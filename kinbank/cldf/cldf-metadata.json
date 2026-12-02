@@ -2,6 +2,7 @@
     "@context": "http://www.w3.org/ns/csvw",
     "aboutUrl": null,
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Wordlist",
+    "dc:source": "sources.bib",
     "dc:title": "kinbank/varikin",
     "prov:wasDerivedFrom": [
         {
@@ -43,7 +44,7 @@
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
             "dc:description": "\nRaw lexical data item as it can be pulled out of the original datasets.\n\nThis is the basis for creating rows in CLDF representations of the data by\n- splitting the lexical item into forms\n- cleaning the forms\n- potentially tokenizing the form\n",
-            "dc:extent": 2704,
+            "dc:extent": 3314,
             "tableSchema": {
                 "columns": [
                     {
@@ -147,7 +148,7 @@
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
             "dc:description": "CustomLanguage(ID: str = '', Name: Optional[str] = None, ISO639P3code: Optional[str] = None, Glottocode: Optional[str] = None, Macroarea: Optional[str] = None, Latitude: Optional[float] = None, Longitude: Optional[float] = None, Glottolog_Name: Optional[str] = None, Family: Optional[str] = None, Label: Optional[str] = None, Project: Optional[str] = None, ProjectFile: Optional[str] = None, ProjectName: Optional[str] = None, EntryDate: Optional[str] = None, Comment: Optional[str] = None, Link: Optional[str] = None, Set: Optional[str] = None)",
-            "dc:extent": 19,
+            "dc:extent": 20,
             "tableSchema": {
                 "columns": [
                     {

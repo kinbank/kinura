@@ -11,21 +11,20 @@ this dataset using the DOI of the [particular released version](../../releases/)
 ## Statistics
 
 
-![Glottolog: 100%](https://img.shields.io/badge/Glottolog-100%25-brightgreen.svg "Glottolog: 100%")
-![Concepticon: 14%](https://img.shields.io/badge/Concepticon-14%25-red.svg "Concepticon: 14%")
-![Source: 100%](https://img.shields.io/badge/Source-100%25-brightgreen.svg "Source: 100%")
+![Glottolog: 100%](etc/badge_languages.svg)
+![Concepticon: 15%](etc/badge_concepts.svg)
+![Source: 0%](etc/badge_sources.svg)
 
-- **Varieties:** 19
-- **Concepts:** 226
-- **Lexemes:** 3,132
-- **Sources:** 38
+- **Varieties:** 20 (linked to 20 different Glottocodes)
+- **Concepts:** 226 (linked to 19 different Concepticon concept sets)
+- **Lexemes:** 3,314
+- **Sources:** 0
 - **Synonymy:** 1.37
 
 ## Possible Improvements:
 
+- Entries missing sources: 3314/3314 (100.00%%)
 
-
-- Entries missing sources: 13/3132 (0.42%)
 
 ## CLDF Datasets
 
