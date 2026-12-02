@@ -2,9 +2,6 @@
     "@context": "http://www.w3.org/ns/csvw",
     "aboutUrl": null,
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Wordlist",
-    "dc:isVersionOf": null,
-    "dc:related": null,
-    "dc:source": "sources.bib",
     "dc:title": "kinbank/varikin",
     "prov:wasDerivedFrom": [
         {
@@ -33,7 +30,7 @@
         },
         {
             "dc:title": "python",
-            "dc:description": "3.10.12"
+            "dc:description": "3.10.13"
         },
         {
             "dc:title": "python-packages",
@@ -46,7 +43,7 @@
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
             "dc:description": "\nRaw lexical data item as it can be pulled out of the original datasets.\n\nThis is the basis for creating rows in CLDF representations of the data by\n- splitting the lexical item into forms\n- cleaning the forms\n- potentially tokenizing the form\n",
-            "dc:extent": 3132,
+            "dc:extent": 0,
             "tableSchema": {
                 "columns": [
                     {
@@ -149,7 +146,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
-            "dc:extent": 19,
+            "dc:extent": 0,
             "tableSchema": {
                 "columns": [
                     {
@@ -205,38 +202,6 @@
                     {
                         "datatype": "string",
                         "name": "Family"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Label"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Project"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "ProjectFile"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "ProjectName"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "EntryDate"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Comment"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Link"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Set"
                     }
                 ],
                 "primaryKey": [
@@ -247,7 +212,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
-            "dc:extent": 226,
+            "dc:extent": 0,
             "tableSchema": {
                 "columns": [
                     {
@@ -269,18 +234,6 @@
                     {
                         "datatype": "string",
                         "name": "Concepticon_Gloss"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Parameter"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Group"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Dataset"
                     }
                 ],
                 "primaryKey": [
