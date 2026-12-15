@@ -41,15 +41,15 @@ _Borrowing source lang._: Language from which the kin term was borrowed. Can be 
 
 _Borrowed when?/Age for non-borrowed_: Rough time estimate of when the borrowing took place. Can be listed also for calques and words with borrowed elements. For non-borrowed words, information concerning the period when the word was coined is given (for example “Udmurt-specific” (exclusive Udmurt innovation), “inherited PP” (Permic innovation, i.e. also attested in other Permic languages), PU (Proto-Uralic), etc).
 
-_Lexical references_: References concerning the lexical item in question. For the list of references see the file References.pdf.
+_Lexical references_: References concerning the lexical item in question. For the list of references see the file kinbank/raw/sources.bib.
 
-_Etymological references_: References concerning the etymology of the word. For the list of references see the file References.pdf.
+_Etymological references_: References concerning the etymology of the word. For the list of references see the file kinbank/raw/sources.bib.
 
 _Semantic scope_: The meaning of the kin term when it differs notably from the basic meaning listed in the Description column.
 
 _Effect on the lexicon_: The effect of the loanword on the lexicon of the recipient language (in cases it can be known). We followed the categorization by Haspelmath & Tadmor (2009: 49): “insertion (the word is inserted into the vocabulary as a completely new item), replacement (the word may replace an earlier word with the same meaning that falls out of use, or changes its meaning), or coexistence (the word may coexist with a native word with the same meaning)”.
 
-_Analyzability_: 1 = unanalyzable, 2 = semi-analyzable, 3 = analyzable derived, 4 = analyzable compound, 5 = analyzable phrasal. For more details concerning how the class of analyzability was defined, see the file Defining the class of analyzability.pdf.
+_Analyzability_: 1 = unanalyzable, 2 = semi-analyzable, 3 = analyzable derived, 4 = analyzable compound, 5 = analyzable phrasal. For more details concerning how the class of analyzability was defined, see the file supporting_files/Defining_the_class_of_analyzability.pdf.
 
 _Gloss_: In general, a morphological gloss is provided when the term consists of components not in the nominative case. The application is inconsistent, however.
 
@@ -59,7 +59,7 @@ _Comments_: Comments concerning the kin term in question.
 
 _Deeper donor language_: Deeper donor of the loanword in question.
 
-_Ref. for deeper donor language_: Reference for the information concerning the deeper donor language. For the list of references see the file References.pdf
+_Ref. for deeper donor language_: Reference for the information concerning the deeper donor language. For the list of references see the file kinbank/raw/sources.bib
 
 # Technical Notes
 
