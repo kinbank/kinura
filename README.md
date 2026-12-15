@@ -19,47 +19,47 @@ The languages included in the database cover all major branches of the Uralic la
 
 Contents of the database (name of the column in italics)
 
-Kin category: Broad kin category.
+_Kin category_: Broad kin category.
 
-Description: More precise description of the kin category.
+_Description_: More precise description of the kin category.
 
-Parameter: Abbreviated description of the kin category. Basic abbreviations from which the parameters are formed by combining are: m = male speaker, f = female speaker, e = elder, y = younger, G = sibling, B = brother, Z = sister, C = child, F = father, M = mother, D = daughter, S = son, P = parent, A = ancestor,  W = wife, H = husband, E = spouse. 
+_Parameter_: Abbreviated description of the kin category. Basic abbreviations from which the parameters are formed by combining are: m = male speaker, f = female speaker, e = elder, y = younger, G = sibling, B = brother, Z = sister, C = child, F = father, M = mother, D = daughter, S = son, P = parent, A = ancestor,  W = wife, H = husband, E = spouse. 
 
-Word: Kin term in the language in question.
+_Word_: Kin term in the language in question.
 
-Word in non-Latin script: Non-Latin script of the kin term. These are included for languages and words that have conventional and widely used non-Latin orthographies.
+_Word in non-Latin script_: Non-Latin script of the kin term. These are included for languages and words that have conventional and widely used non-Latin orthographies.
 
-Source word: The original word in the donor language (for words that get a borrowing score 1-4, see below).
+_Source word_: The original word in the donor language (for words that get a borrowing score 1-4, see below).
 
-Certainty of borrowing (0-4): Similarly to Haspelmath & Tadmor (2009: 13) we define a loanword as “a lexeme that has been transferred from one lect into another and is used as a word (rather than as an affix, for example) in the recipient language”. For words which filled this definition the following categorisation was used: 4 = clearly borrowed, 3 = probably borrowed, 2 = perhaps borrowed, 1 = very little evidence for borrowing, 0 = no evidence for borrowing. For more information of how this classification was applied to Uralic languages, see Metsäranta et al. (2023: 151–154). In addition, words marked as calques (see below) are classified as 3. These class 3 calques were not included in the calculations of Metsäranta et al. 2023.
+_Certainty of borrowing (0-4)_: Similarly to Haspelmath & Tadmor (2009: 13) we define a loanword as “a lexeme that has been transferred from one lect into another and is used as a word (rather than as an affix, for example) in the recipient language”. For words which filled this definition the following categorisation was used: 4 = clearly borrowed, 3 = probably borrowed, 2 = perhaps borrowed, 1 = very little evidence for borrowing, 0 = no evidence for borrowing. For more information of how this classification was applied to Uralic languages, see Metsäranta et al. (2023: 151–154). In addition, words marked as calques (see below) are classified as 3. These class 3 calques were not included in the calculations of Metsäranta et al. 2023.
 
-Calque (1): Kin terms which are loan translations or calques, i.e. have been coined by semantic borrowing, are marked with 1. More information is provided in unclear cases. A term is marked as a calque when there is strong historical evidence that it originated through loan translation and when the source language can be identified with reasonable certainty.
+_Calque (1)_: Kin terms which are loan translations or calques, i.e. have been coined by semantic borrowing, are marked with 1. More information is provided in unclear cases. A term is marked as a calque when there is strong historical evidence that it originated through loan translation and when the source language can be identified with reasonable certainty.
 
-Words with borrowed elements: Words which do not fill the definition of a loanword (see above) but have borrowed elements. If the word has borrowed elements but it is not a calque, it is classified as 0 in the Certainty of borrowing (0-4) column.
+_Words with borrowed elements_: Words which do not fill the definition of a loanword (see above) but have borrowed elements. If the word has borrowed elements but it is not a calque, it is classified as 0 in the Certainty of borrowing (0-4) column.
 
-Borrowing source lang.: Language from which the kin term was borrowed. Can be listed also for calques and words with borrowed elements.
+_Borrowing source lang._: Language from which the kin term was borrowed. Can be listed also for calques and words with borrowed elements.
 
-Borrowed when?/Age for non-borrowed: Rough time estimate of when the borrowing took place. Can be listed also for calques and words with borrowed elements. For non-borrowed words, information concerning the period when the word was coined is given (for example “Udmurt-specific” (exclusive Udmurt innovation), “inherited PP” (Permic innovation, i.e. also attested in other Permic languages), PU (Proto-Uralic), etc).
+_Borrowed when?/Age for non-borrowed_: Rough time estimate of when the borrowing took place. Can be listed also for calques and words with borrowed elements. For non-borrowed words, information concerning the period when the word was coined is given (for example “Udmurt-specific” (exclusive Udmurt innovation), “inherited PP” (Permic innovation, i.e. also attested in other Permic languages), PU (Proto-Uralic), etc).
 
-Lexical references: References concerning the lexical item in question. For the list of references see the file References.pdf.
+_Lexical references_: References concerning the lexical item in question. For the list of references see the file References.pdf.
 
-Etymological references: References concerning the etymology of the word. For the list of references see the file References.pdf.
+_Etymological references_: References concerning the etymology of the word. For the list of references see the file References.pdf.
 
-Semantic scope: The meaning of the kin term when it differs notably from the basic meaning listed in the Description column.
+_Semantic scope_: The meaning of the kin term when it differs notably from the basic meaning listed in the Description column.
 
-Effect on the lexicon: The effect of the loanword on the lexicon of the recipient language (in cases it can be known). We followed the categorization by Haspelmath & Tadmor (2009: 49): “insertion (the word is inserted into the vocabulary as a completely new item), replacement (the word may replace an earlier word with the same meaning that falls out of use, or changes its meaning), or coexistence (the word may coexist with a native word with the same meaning)”.
+_Effect on the lexicon_: The effect of the loanword on the lexicon of the recipient language (in cases it can be known). We followed the categorization by Haspelmath & Tadmor (2009: 49): “insertion (the word is inserted into the vocabulary as a completely new item), replacement (the word may replace an earlier word with the same meaning that falls out of use, or changes its meaning), or coexistence (the word may coexist with a native word with the same meaning)”.
 
-Analyzability: 1 = unanalyzable, 2 = semi-analyzable, 3 = analyzable derived, 4 = analyzable compound, 5 = analyzable phrasal. For more details concerning how the class of analyzability was defined, see the file Defining the class of analyzability.pdf.
+_Analyzability_: 1 = unanalyzable, 2 = semi-analyzable, 3 = analyzable derived, 4 = analyzable compound, 5 = analyzable phrasal. For more details concerning how the class of analyzability was defined, see the file Defining the class of analyzability.pdf.
 
-Gloss: In general, a morphological gloss is provided when the term consists of components not in the nominative case. The application is inconsistent, however.
+_Gloss_: In general, a morphological gloss is provided when the term consists of components not in the nominative case. The application is inconsistent, however.
 
-Alternative: Alternative kin term used in the language in question.
+_Alternative_: Alternative kin term used in the language in question.
 
-Comments: Comments concerning the kin term in question.
+_Comments_: Comments concerning the kin term in question.
 
-Deeper donor language: Deeper donor of the loanword in question.
+_Deeper donor language_: Deeper donor of the loanword in question.
 
-Ref. for deeper donor language: Reference for the information concerning the deeper donor language. For the list of references see the file References.pdf
+_Ref. for deeper donor language_: Reference for the information concerning the deeper donor language. For the list of references see the file References.pdf
 
 # Technical Notes
 
