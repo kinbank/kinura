@@ -13,17 +13,17 @@ this dataset using the DOI of the [particular released version](../../releases/)
 
 ![Glottolog: 100%](etc/badge_languages.svg)
 ![Concepticon: 15%](etc/badge_concepts.svg)
-![Source: 0%](etc/badge_sources.svg)
+![Source: 100%](etc/badge_sources.svg)
 
 - **Varieties:** 20 (linked to 20 different Glottocodes)
 - **Concepts:** 226 (linked to 19 different Concepticon concept sets)
 - **Lexemes:** 3,314
-- **Sources:** 0
+- **Sources:** 77
 - **Synonymy:** 1.37
 
 ## Possible Improvements:
 
-- Entries missing sources: 3314/3314 (100.00%%)
+- Entries missing sources: 10/3314 (0.30%%)
 
 
 ## CLDF Datasets
