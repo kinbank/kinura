@@ -15,9 +15,9 @@ Information included in this database has been used in the following publication
 The data were collected as part of the project KINURA: Evolution of kinship in Uralic speaking populations (University of Helsinki) funded by the Kone Foundation.
 
 ## Languages
-The languages included in the database cover all major branches of the Uralic language family. These languages are (glottocodes given in the parenthesis): South Saami (sout2674), North Saami (nort2671), Skolt Saami (skol1241), Hungarian (hung1274), Finnish (finn1318), Livonian (livv1244), Estonian (esto1258), Veps (veps1250), Moksha (moks1248), Erzya (erzy1239), Hill Mari (west2392), Meadow Mari (gras1239), Komi-Zyrian (komi1268), Udmurt (udmu1245), Sosva Mansi (nort2677), Kazym Khanty (nort2672), Tundra Nenets (nene1249), Forest Enets (fore1265), Taz Selkup (tazz1244) and Nganasan (ngan1291). These languages with the exception of Taz Selkup were included also in Honkola et al. (2022).
+The languages included in the database cover all major branches of the Uralic language family. These languages are (glottocodes given in the parenthesis): South Saami (sout2674), North Saami (nort2671), Skolt Saami (skol1241), Hungarian (hung1274), Finnish (finn1318), Livonian (livv1244), Estonian (esto1258), Veps (veps1250), Moksha (moks1248), Erzya (erzy1239), Hill Mari (west2392), Meadow Mari (gras1239), Komi-Zyrian (komi1268), Udmurt (udmu1245), Sosva Mansi (nort2677), Kazym Khanty (nort2672), Tundra Nenets (nene1249), Forest Enets (fore1265), Taz Selkup (tazz1244) and Nganasan (ngan1291).
 
-Contents of the database (name of the column in italics)
+**Contents of the database (name of the column in italics)**
 
 _Kin category_: Broad kin category.
 
